@@ -1,4 +1,4 @@
-# Agentic Autonomous Classification — V1
+# Agentic Autonomous Classification
 
 An autonomous agent framework that takes a tabular **classification** problem, figures out
 how to solve it, builds and validates models, and submits the result to Kaggle — without a
